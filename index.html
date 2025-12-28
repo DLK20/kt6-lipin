@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<title>Panel</title>
+		<style>
+			body {
+				margin: 0;
+				background: #1e1e2f;
+				font-family: Arial, sans-serif;
+				color: white;
+			}
+
+			.panel {
+				display: grid;
+				grid-template-columns: repeat(4, 1fr);
+				grid-auto-rows: 120px;
+				gap: 10px;
+				padding: 20px;
+				max-width: 800px;
+			}
+
+			.tile {
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				font-size: 18px;
+				border-radius: 6px;
+			}
+
+			.mail {
+				background: #3b82f6;
+			}
+			.finance {
+				background: #22c55e;
+			}
+			.browser {
+				background: #2563eb;
+			}
+			.calendar {
+				background: #7c3aed;
+			}
+
+			.weather {
+				background: #64748b;
+				grid-column: span 2;
+			}
+
+			.help {
+				background: #ea580c;
+			}
+			.people {
+				background: #f97316;
+			}
+
+			.desktop {
+				background: #eab308;
+				grid-row: span 2;
+			}
+
+			.games {
+				background: #16a34a;
+			}
+			.music {
+				background: #db2777;
+			}
+			.sports {
+				background: #6d28d9;
+				grid-column: span 2;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="panel">
+			<div class="tile mail">Почта</div>
+			<div class="tile finance">Финансы</div>
+			<div class="tile browser">Браузер</div>
+			<div class="tile calendar">Календарь</div>
+
+			<div class="tile desktop">Рабочий стол</div>
+			<div class="tile weather">Погода</div>
+			<div class="tile help">Помощь</div>
+
+			<div class="tile people">Люди</div>
+			<div class="tile games">Игры</div>
+			<div class="tile music">Музыка</div>
+
+			<div class="tile sports">Спорт</div>
+		</div>
+	</body>
+</html>

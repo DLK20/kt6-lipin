@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<title>Grid</title>
+		<style>
+			body {
+				margin: 0;
+				height: 100vh;
+				font-family: Arial, sans-serif;
+			}
+
+			.container {
+				display: grid;
+				height: 100vh;
+				gap: 10px;
+				padding: 10px;
+				background: white;
+
+				grid-template-columns: 200px 1fr 200px;
+				grid-template-rows: 100px 1fr 100px;
+
+				grid-template-areas:
+					'nav header header'
+					'nav article ads'
+					'nav footer ads';
+			}
+
+			.block {
+				background: #f9d833;
+				padding: 10px;
+				font-size: 18px;
+				font-weight: bold;
+			}
+
+			nav {
+				grid-area: nav;
+			}
+
+			header {
+				grid-area: header;
+			}
+
+			article {
+				grid-area: article;
+			}
+
+			aside {
+				grid-area: ads;
+			}
+
+			footer {
+				grid-area: footer;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="container">
+			<nav class="block">Nav</nav>
+			<header class="block">Header</header>
+			<article class="block">Article</article>
+			<aside class="block">Ads</aside>
+			<footer class="block">Footer</footer>
+		</div>
+	</body>
+</html>
